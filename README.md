@@ -1,6 +1,6 @@
 # Pocket Heist
 
-Starter project for the Claude Code Masterclass.
+Starter project for the Claude Code Masterclass!
 
 ## Getting Started
 
